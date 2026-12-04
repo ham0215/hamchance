@@ -1,1 +1,0 @@
-import"./react-CZlMOiU-.js";import{Et as e,Ft as t}from"./DocsRenderer-JROSPFPF-jhXJIyL6.js";e();export{t as color};
