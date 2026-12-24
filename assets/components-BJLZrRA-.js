@@ -1,1 +1,0 @@
-import"./react-Cdudld29.js";import"./react-dom-mUO9igUf.js";import{at as e,ot as t}from"./DocsRenderer-JROSPFPF-CNyTnt58.js";t();export{e as createCopyToClipboardFunction};

@@ -1,1 +1,0 @@
-import"./react-Cdudld29.js";import{Et as e,Ft as t}from"./DocsRenderer-JROSPFPF-CNyTnt58.js";e();export{t as color};

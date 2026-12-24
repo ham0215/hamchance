@@ -1,0 +1,1 @@
+import"./react-BAtCAmvh.js";import{Et as e,Ft as t}from"./DocsRenderer-JROSPFPF-ChkeCQcJ.js";e();export{t as color};

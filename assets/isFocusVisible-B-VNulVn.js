@@ -1,0 +1,1 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";function t(n){try{return n.matches(`:focus-visible`)}catch{}return!1}function e(){return(e=n((()=>{})))()}export{t as n,e as t};

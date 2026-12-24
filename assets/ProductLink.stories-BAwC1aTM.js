@@ -1,0 +1,5 @@
+import{n}from"./rolldown-runtime-ltQkTZr0.js";import{t}from"./jsx-runtime-DafhyjC7.js";import{i,n as e,r,t as a}from"./ProductLink-RIdRl6WN.js";var o,s,c,l,u;function d(){return(d=n((()=>{o=t(),i(),e(),s={title:`features/Home/ProductLink`,component:a,args:{href:`https://github.com/example`,productName:`GitHub`,name:`@example`,children:(0,o.jsx)(r,{color:`black`,size:46})}},c={},l={args:{name:`@verylongusernamethatmightoverflow`}},u=[`Default`,`WithLongName`],c.parameters={...c.parameters,docs:{...c.parameters?.docs,source:{originalSource:`{}`,...c.parameters?.docs?.source}}},l.parameters={...l.parameters,docs:{...l.parameters?.docs,source:{originalSource:`{
+  args: {
+    name: '@verylongusernamethatmightoverflow'
+  }
+}`,...l.parameters?.docs?.source}}}})))()}d();export{c as Default,l as WithLongName,u as __namedExportsOrder,s as default};
